@@ -1,0 +1,60 @@
+body {
+    margin:0;
+    padding:0;
+    font-size: 14px;
+}
+
+
+.homepage {
+    padding: 20px;
+}
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    padding: 0;
+}
+nav li {
+    font-size: 28px;
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 42px;
+}
+nav a {
+    text-decoration: none;
+    color: #1c1919;
+}
+nav a.router-link-active {
+    font-weight: bold;
+}
+section {
+    margin-top: 20px;
+}
+
+
+/*admin/user--start*/
+
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #578fd5;
+    text-align: center;
+}
+/*admin/user--end*/
+
+
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+
+
+
+
